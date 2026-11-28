@@ -9,19 +9,19 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -380,
-    "book": "DraftKings",
-    "status": "qualifying"
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
    },
    "2.5": {
-    "best": -125,
-    "book": "DraftKings",
-    "status": "qualifying"
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
    }
   },
   "stats": {
    "avg": [
-    1.82,
+    2.0,
     1.55
    ],
    "h2h": 2.6,
@@ -42,14 +42,14 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -400,
-    "book": "DraftKings",
-    "status": "qualifying"
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
    },
    "2.5": {
-    "best": -130,
-    "book": "DraftKings",
-    "status": "qualifying"
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
    }
   },
   "stats": {
@@ -123,6 +123,39 @@
     1.56
    ],
    "h2h": 3.2,
+   "h2h_n": 5,
+   "last5": [
+    4,
+    4
+   ]
+  }
+ },
+ "401879214": {
+  "away": "Manchester City",
+  "event_id": "401879214",
+  "flagged_on": "2026-11-28",
+  "home": "Brentford",
+  "kickoff": "2026-12-05T20:00Z",
+  "league": "Premier League",
+  "league_code": "epl",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    2.0,
+    2.0
+   ],
+   "h2h": 2.6,
    "h2h_n": 5,
    "last5": [
     4,
@@ -262,6 +295,72 @@
    ]
   }
  },
+ "401880113": {
+  "away": "Southampton",
+  "event_id": "401880113",
+  "flagged_on": "2026-11-28",
+  "home": "Wolverhampton Wanderers",
+  "kickoff": "2026-12-05T15:00Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.72,
+    1.89
+   ],
+   "h2h": 2.6,
+   "h2h_n": 5,
+   "last5": [
+    4,
+    4
+   ]
+  }
+ },
+ "401880115": {
+  "away": "Queens Park Rangers",
+  "event_id": "401880115",
+  "flagged_on": "2026-11-28",
+  "home": "Stoke City",
+  "kickoff": "2026-12-05T15:00Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.5,
+    1.5
+   ],
+   "h2h": 1.6,
+   "h2h_n": 5,
+   "last5": [
+    4,
+    5
+   ]
+  }
+ },
  "401880116": {
   "away": "West Ham United",
   "event_id": "401880116",
@@ -284,8 +383,8 @@
   },
   "stats": {
    "avg": [
-    1.53,
-    2.24
+    1.5,
+    2.17
    ],
    "h2h": 2.2,
    "h2h_n": 5,
@@ -314,6 +413,38 @@
     "book": null,
     "status": "pending_odds"
    }
+  },
+  "notes": {
+   "details": [
+    "First-half sub: West Ham United 10'",
+    "12 shots on target, 1 goals"
+   ],
+   "flags": [
+    "first_half_sub",
+    "wasteful"
+   ],
+   "stats": {
+    "saves": [
+     5,
+     6
+    ],
+    "shots": [
+     19,
+     8
+    ],
+    "sot": [
+     7,
+     5
+    ]
+   }
+  },
+  "result": {
+   "away": 0,
+   "home": 1,
+   "over15": false,
+   "over25": false,
+   "settled_on": "2026-11-28",
+   "total": 1
   },
   "stats": {
    "avg": [
@@ -380,6 +511,39 @@
     "book": null,
     "status": "pending_odds"
    }
+  },
+  "notes": {
+   "details": [
+    "Red card: Sheffield United 77'",
+    "Injury delay 22'",
+    "Injury delay 90'"
+   ],
+   "flags": [
+    "injury_delay",
+    "red_card"
+   ],
+   "stats": {
+    "saves": [
+     2,
+     2
+    ],
+    "shots": [
+     11,
+     9
+    ],
+    "sot": [
+     3,
+     3
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 1,
+   "over15": true,
+   "over25": false,
+   "settled_on": "2026-11-28",
+   "total": 2
   },
   "stats": {
    "avg": [
@@ -1935,6 +2099,32 @@
     "status": "qualifying"
    }
   },
+  "notes": {
+   "details": [],
+   "flags": [],
+   "stats": {
+    "saves": [
+     4,
+     0
+    ],
+    "shots": [
+     9,
+     13
+    ],
+    "sot": [
+     1,
+     5
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 0,
+   "over15": false,
+   "over25": false,
+   "settled_on": "2026-11-28",
+   "total": 1
+  },
   "stats": {
    "avg": [
     1.5,
@@ -1967,6 +2157,36 @@
     "book": "BetRivers",
     "status": "below"
    }
+  },
+  "notes": {
+   "details": [
+    "Goal 90'"
+   ],
+   "flags": [
+    "late_goal"
+   ],
+   "stats": {
+    "saves": [
+     2,
+     3
+    ],
+    "shots": [
+     18,
+     9
+    ],
+    "sot": [
+     5,
+     2
+    ]
+   }
+  },
+  "result": {
+   "away": 0,
+   "home": 1,
+   "over15": false,
+   "over25": false,
+   "settled_on": "2026-11-28",
+   "total": 1
   },
   "stats": {
    "avg": [
