@@ -22,7 +22,7 @@
   "stats": {
    "avg": [
     2.0,
-    1.55
+    1.58
    ],
    "h2h": 2.6,
    "h2h_n": 5,
@@ -51,6 +51,37 @@
     "book": null,
     "status": "pending_odds"
    }
+  },
+  "notes": {
+   "details": [
+    "Injury delay 17'",
+    "Injury delay 85'"
+   ],
+   "flags": [
+    "injury_delay"
+   ],
+   "stats": {
+    "saves": [
+     4,
+     4
+    ],
+    "shots": [
+     13,
+     15
+    ],
+    "sot": [
+     5,
+     5
+    ]
+   }
+  },
+  "result": {
+   "away": 2,
+   "home": 2,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-11-29",
+   "total": 4
   },
   "stats": {
    "avg": [
@@ -478,6 +509,40 @@
     "book": null,
     "status": "pending_odds"
    }
+  },
+  "notes": {
+   "details": [
+    "First-half sub: Swansea City 14'",
+    "Injury delay 9'",
+    "Injury delay 14'",
+    "Injury delay 80'"
+   ],
+   "flags": [
+    "first_half_sub",
+    "injury_delay"
+   ],
+   "stats": {
+    "saves": [
+     2,
+     4
+    ],
+    "shots": [
+     27,
+     16
+    ],
+    "sot": [
+     7,
+     2
+    ]
+   }
+  },
+  "result": {
+   "away": 0,
+   "home": 3,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-11-29",
+   "total": 3
   },
   "stats": {
    "avg": [
@@ -1937,9 +2002,9 @@
   "stats": {
    "avg": [
     1.86,
-    1.77
+    1.78
    ],
-   "h2h": 3.2,
+   "h2h": 3.6,
    "h2h_n": 5,
    "last5": [
     4,
@@ -2033,6 +2098,41 @@
     "status": "pending_odds"
    }
   },
+  "notes": {
+   "details": [
+    "Penalty missed: Portland Timbers 63'",
+    "Goal 85'",
+    "Injury delay 27'",
+    "Injury delay 90'"
+   ],
+   "flags": [
+    "injury_delay",
+    "late_goal",
+    "penalty"
+   ],
+   "stats": {
+    "saves": [
+     3,
+     3
+    ],
+    "shots": [
+     15,
+     14
+    ],
+    "sot": [
+     5,
+     6
+    ]
+   }
+  },
+  "result": {
+   "away": 2,
+   "home": 2,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-11-29",
+   "total": 4
+  },
   "stats": {
    "avg": [
     1.77,
@@ -2065,6 +2165,40 @@
     "book": "BetRivers",
     "status": "qualifying"
    }
+  },
+  "notes": {
+   "details": [
+    "Goal 88'",
+    "Injury delay 37'",
+    "Injury delay 65'",
+    "Injury delay 86'"
+   ],
+   "flags": [
+    "injury_delay",
+    "late_goal"
+   ],
+   "stats": {
+    "saves": [
+     5,
+     1
+    ],
+    "shots": [
+     9,
+     13
+    ],
+    "sot": [
+     2,
+     4
+    ]
+   }
+  },
+  "result": {
+   "away": 0,
+   "home": 1,
+   "over15": false,
+   "over25": false,
+   "settled_on": "2026-11-29",
+   "total": 1
   },
   "stats": {
    "avg": [
@@ -2464,6 +2598,39 @@
    ]
   }
  },
+ "401933735": {
+  "away": "LAFC",
+  "event_id": "401933735",
+  "flagged_on": "2026-11-29",
+  "home": "St. Louis CITY SC",
+  "kickoff": "2026-12-03T01:00Z",
+  "league": "MLS",
+  "league_code": "mls",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.75,
+    1.61
+   ],
+   "h2h": 3.6,
+   "h2h_n": 5,
+   "last5": [
+    4,
+    5
+   ]
+  }
+ },
  "401933737": {
   "away": "Chicago Fire FC",
   "event_id": "401933737",
@@ -2483,6 +2650,44 @@
     "book": "FanDuel",
     "status": "qualifying"
    }
+  },
+  "notes": {
+   "details": [
+    "First-half sub: Charlotte FC 34'",
+    "Goal 90'",
+    "Injury delay 30'",
+    "Injury delay 33'",
+    "Injury delay 61'",
+    "Injury delay 65'",
+    "Injury delay 68'"
+   ],
+   "flags": [
+    "first_half_sub",
+    "injury_delay",
+    "late_goal"
+   ],
+   "stats": {
+    "saves": [
+     3,
+     5
+    ],
+    "shots": [
+     13,
+     14
+    ],
+    "sot": [
+     7,
+     4
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 2,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-11-29",
+   "total": 3
   },
   "stats": {
    "avg": [
