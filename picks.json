@@ -9,12 +9,12 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -370,
+    "best": -360,
     "book": "DraftKings",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -125,
+    "best": -120,
     "book": "DraftKings",
     "status": "qualifying"
    }
@@ -171,13 +171,13 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -650,
-    "book": "DraftKings",
+    "best": -625,
+    "book": "Bovada",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -192,
-    "book": "FanDuel",
+    "best": -188,
+    "book": "Bovada",
     "status": "qualifying"
    }
   },
@@ -1298,6 +1298,72 @@
    ]
   }
  },
+ "401915281": {
+  "away": "Fenerbahce",
+  "event_id": "401915281",
+  "flagged_on": "2026-12-02",
+  "home": "LASK Linz",
+  "kickoff": "2026-12-09T20:00Z",
+  "league": "Champions League",
+  "league_code": "ucl",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    2.26,
+    2.28
+   ],
+   "h2h": 3.0,
+   "h2h_n": 1,
+   "last5": [
+    4,
+    5
+   ]
+  }
+ },
+ "401915283": {
+  "away": "Como",
+  "event_id": "401915283",
+  "flagged_on": "2026-12-02",
+  "home": "Real Betis",
+  "kickoff": "2026-12-09T17:45Z",
+  "league": "Champions League",
+  "league_code": "ucl",
+  "markets": {
+   "1.5": {
+    "best": -600,
+    "book": "DraftKings",
+    "status": "qualifying"
+   },
+   "2.5": {
+    "best": -184,
+    "book": "FanDuel",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.63,
+    2.39
+   ],
+   "h2h": 4.0,
+   "h2h_n": 1,
+   "last5": [
+    4,
+    4
+   ]
+  }
+ },
  "401915285": {
   "away": "Manchester City",
   "event_id": "401915285",
@@ -1817,6 +1883,138 @@
    "h2h_n": 4,
    "last5": [
     4,
+    5
+   ]
+  }
+ },
+ "401915366": {
+  "away": "Atl\u00e9tico Madrid",
+  "event_id": "401915366",
+  "flagged_on": "2026-12-02",
+  "home": "PSV Eindhoven",
+  "kickoff": "2026-12-09T20:00Z",
+  "league": "Champions League",
+  "league_code": "ucl",
+  "markets": {
+   "1.5": {
+    "best": -900,
+    "book": "DraftKings",
+    "status": "below"
+   },
+   "2.5": {
+    "best": -240,
+    "book": "BetRivers",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    2.74,
+    1.84
+   ],
+   "h2h": 1.6,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    4
+   ]
+  }
+ },
+ "401915367": {
+  "away": "Real Madrid",
+  "event_id": "401915367",
+  "flagged_on": "2026-12-02",
+  "home": "Arsenal",
+  "kickoff": "2026-12-09T20:00Z",
+  "league": "Champions League",
+  "league_code": "ucl",
+  "markets": {
+   "1.5": {
+    "best": -600,
+    "book": "DraftKings",
+    "status": "qualifying"
+   },
+   "2.5": {
+    "best": -184,
+    "book": "FanDuel",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.65,
+    2.74
+   ],
+   "h2h": 2.2,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    5
+   ]
+  }
+ },
+ "401915368": {
+  "away": "Internazionale",
+  "event_id": "401915368",
+  "flagged_on": "2026-12-02",
+  "home": "Borussia Dortmund",
+  "kickoff": "2026-12-09T20:00Z",
+  "league": "Champions League",
+  "league_code": "ucl",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.62,
+    2.56
+   ],
+   "h2h": 3.0,
+   "h2h_n": 3,
+   "last5": [
+    5,
+    5
+   ]
+  }
+ },
+ "401915369": {
+  "away": "FC Porto",
+  "event_id": "401915369",
+  "flagged_on": "2026-12-02",
+  "home": "Liverpool",
+  "kickoff": "2026-12-09T20:00Z",
+  "league": "Champions League",
+  "league_code": "ucl",
+  "markets": {
+   "1.5": {
+    "best": -700,
+    "book": "DraftKings",
+    "status": "below"
+   },
+   "2.5": {
+    "best": -205,
+    "book": "DraftKings",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    2.12,
+    2.12
+   ],
+   "h2h": 3.0,
+   "h2h_n": 5,
+   "last5": [
+    5,
     5
    ]
   }
@@ -2932,6 +3130,39 @@
    "last5": [
     4,
     5
+   ]
+  }
+ },
+ "401937455": {
+  "away": "FC Cincinnati",
+  "event_id": "401937455",
+  "flagged_on": "2026-12-02",
+  "home": "Charlotte FC",
+  "kickoff": "2026-12-06T17:00Z",
+  "league": "MLS",
+  "league_code": "mls",
+  "markets": {
+   "1.5": {
+    "best": -1100,
+    "book": "BetMGM",
+    "status": "below"
+   },
+   "2.5": {
+    "best": -295,
+    "book": "FanDuel",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.94,
+    1.95
+   ],
+   "h2h": 3.4,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    4
    ]
   }
  },
