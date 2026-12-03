@@ -19,6 +19,38 @@
     "status": "qualifying"
    }
   },
+  "notes": {
+   "details": [
+    "Goal 88'",
+    "10 shots on target, 2 goals"
+   ],
+   "flags": [
+    "late_goal",
+    "wasteful"
+   ],
+   "stats": {
+    "saves": [
+     4,
+     2
+    ],
+    "shots": [
+     13,
+     17
+    ],
+    "sot": [
+     4,
+     6
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 1,
+   "over15": true,
+   "over25": false,
+   "settled_on": "2026-12-03",
+   "total": 2
+  },
   "stats": {
    "avg": [
     2.0,
@@ -161,6 +193,39 @@
    ]
   }
  },
+ "401879213": {
+  "away": "Liverpool",
+  "event_id": "401879213",
+  "flagged_on": "2026-12-03",
+  "home": "Chelsea",
+  "kickoff": "2026-12-05T12:30Z",
+  "league": "Premier League",
+  "league_code": "epl",
+  "markets": {
+   "1.5": {
+    "best": -650,
+    "book": "DraftKings",
+    "status": "qualifying"
+   },
+   "2.5": {
+    "best": -195,
+    "book": "BetRivers",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.85,
+    1.62
+   ],
+   "h2h": 2.8,
+   "h2h_n": 5,
+   "last5": [
+    4,
+    4
+   ]
+  }
+ },
  "401879214": {
   "away": "Manchester City",
   "event_id": "401879214",
@@ -171,8 +236,8 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -625,
-    "book": "Bovada",
+    "best": -600,
+    "book": "DraftKings",
     "status": "qualifying"
    },
    "2.5": {
@@ -183,7 +248,7 @@
   },
   "stats": {
    "avg": [
-    2.0,
+    1.92,
     2.0
    ],
    "h2h": 2.6,
@@ -1386,8 +1451,8 @@
   },
   "stats": {
    "avg": [
-    3.89,
-    2.24
+    3.8,
+    2.22
    ],
    "h2h": 3.8,
    "h2h_n": 5,
@@ -1902,7 +1967,7 @@
     "status": "below"
    },
    "2.5": {
-    "best": -240,
+    "best": -245,
     "book": "BetRivers",
     "status": "qualifying"
    }
@@ -1910,13 +1975,13 @@
   "stats": {
    "avg": [
     2.74,
-    1.84
+    1.8
    ],
    "h2h": 1.6,
    "h2h_n": 5,
    "last5": [
     5,
-    4
+    5
    ]
   }
  },
@@ -1935,15 +2000,15 @@
     "status": "qualifying"
    },
    "2.5": {
-    "best": -184,
-    "book": "FanDuel",
+    "best": -185,
+    "book": "DraftKings",
     "status": "qualifying"
    }
   },
   "stats": {
    "avg": [
-    1.65,
-    2.74
+    1.61,
+    2.8
    ],
    "h2h": 2.2,
    "h2h_n": 5,
@@ -2008,7 +2073,7 @@
   },
   "stats": {
    "avg": [
-    2.12,
+    2.11,
     2.12
    ],
    "h2h": 3.0,
@@ -2981,6 +3046,32 @@
     "status": "pending_odds"
    }
   },
+  "notes": {
+   "details": [],
+   "flags": [],
+   "stats": {
+    "saves": [
+     1,
+     4
+    ],
+    "shots": [
+     14,
+     8
+    ],
+    "sot": [
+     5,
+     1
+    ]
+   }
+  },
+  "result": {
+   "away": 0,
+   "home": 1,
+   "over15": false,
+   "over25": false,
+   "settled_on": "2026-12-03",
+   "total": 1
+  },
   "stats": {
    "avg": [
     1.75,
@@ -3133,6 +3224,39 @@
    ]
   }
  },
+ "401937447": {
+  "away": "San Jose Earthquakes",
+  "event_id": "401937447",
+  "flagged_on": "2026-12-03",
+  "home": "Vancouver Whitecaps",
+  "kickoff": "2026-12-06T23:30Z",
+  "league": "MLS",
+  "league_code": "mls",
+  "markets": {
+   "1.5": {
+    "best": -750,
+    "book": "DraftKings",
+    "status": "below"
+   },
+   "2.5": {
+    "best": -230,
+    "book": "DraftKings",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    2.14,
+    1.73
+   ],
+   "h2h": 2.6,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    5
+   ]
+  }
+ },
  "401937455": {
   "away": "FC Cincinnati",
   "event_id": "401937455",
@@ -3143,13 +3267,13 @@
   "league_code": "mls",
   "markets": {
    "1.5": {
-    "best": -1100,
-    "book": "BetMGM",
+    "best": -900,
+    "book": "DraftKings",
     "status": "below"
    },
    "2.5": {
-    "best": -295,
-    "book": "FanDuel",
+    "best": -270,
+    "book": "DraftKings",
     "status": "qualifying"
    }
   },
@@ -3162,6 +3286,39 @@
    "h2h_n": 5,
    "last5": [
     5,
+    4
+   ]
+  }
+ },
+ "401937600": {
+  "away": "St. Louis CITY SC",
+  "event_id": "401937600",
+  "flagged_on": "2026-12-03",
+  "home": "FC Dallas",
+  "kickoff": "2026-12-06T20:30Z",
+  "league": "MLS",
+  "league_code": "mls",
+  "markets": {
+   "1.5": {
+    "best": -500,
+    "book": "DraftKings",
+    "status": "qualifying"
+   },
+   "2.5": {
+    "best": -160,
+    "book": "DraftKings",
+    "status": "qualifying"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.86,
+    1.73
+   ],
+   "h2h": 3.2,
+   "h2h_n": 5,
+   "last5": [
+    4,
     4
    ]
   }
