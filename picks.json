@@ -21,13 +21,13 @@
   },
   "stats": {
    "avg": [
-    2.0,
+    1.93,
     1.93
    ],
    "h2h": 2.4,
    "h2h_n": 5,
    "last5": [
-    4,
+    5,
     4
    ]
   }
@@ -310,6 +310,40 @@
     "book": "Bovada",
     "status": "qualifying"
    }
+  },
+  "notes": {
+   "details": [
+    "Penalty scored: Manchester City 45'",
+    "Goal 88'",
+    "11 shots on target, 2 goals"
+   ],
+   "flags": [
+    "late_goal",
+    "penalty",
+    "wasteful"
+   ],
+   "stats": {
+    "saves": [
+     6,
+     3
+    ],
+    "shots": [
+     14,
+     17
+    ],
+    "sot": [
+     4,
+     7
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 1,
+   "over15": true,
+   "over25": false,
+   "settled_on": "2026-12-06",
+   "total": 2
   },
   "stats": {
    "avg": [
@@ -1577,7 +1611,7 @@
   },
   "stats": {
    "avg": [
-    2.26,
+    2.2,
     2.26
    ],
    "h2h": 3.0,
@@ -1631,20 +1665,20 @@
   "league_code": "ucl",
   "markets": {
    "1.5": {
-    "best": -1600,
+    "best": -1400,
     "book": "DraftKings",
     "status": "below"
    },
    "2.5": {
-    "best": -425,
+    "best": -380,
     "book": "DraftKings",
     "status": "below"
    }
   },
   "stats": {
    "avg": [
-    3.8,
-    2.22
+    3.81,
+    2.16
    ],
    "h2h": 3.8,
    "h2h_n": 5,
@@ -2154,19 +2188,19 @@
   "league_code": "ucl",
   "markets": {
    "1.5": {
-    "best": -900,
+    "best": -800,
     "book": "DraftKings",
     "status": "below"
    },
    "2.5": {
-    "best": -250,
+    "best": -245,
     "book": "DraftKings",
     "status": "qualifying"
    }
   },
   "stats": {
    "avg": [
-    2.74,
+    2.7,
     1.8
    ],
    "h2h": 1.6,
@@ -2187,7 +2221,7 @@
   "league_code": "ucl",
   "markets": {
    "1.5": {
-    "best": -600,
+    "best": -575,
     "book": "DraftKings",
     "status": "qualifying"
    },
@@ -2199,8 +2233,8 @@
   },
   "stats": {
    "avg": [
-    1.61,
-    2.8
+    1.58,
+    2.71
    ],
    "h2h": 2.2,
    "h2h_n": 5,
@@ -2232,7 +2266,7 @@
   },
   "stats": {
    "avg": [
-    1.62,
+    1.59,
     2.63
    ],
    "h2h": 3.0,
@@ -2253,12 +2287,12 @@
   "league_code": "ucl",
   "markets": {
    "1.5": {
-    "best": -700,
+    "best": -650,
     "book": "DraftKings",
-    "status": "below"
+    "status": "qualifying"
    },
    "2.5": {
-    "best": -205,
+    "best": -200,
     "book": "DraftKings",
     "status": "qualifying"
    }
@@ -2266,7 +2300,7 @@
   "stats": {
    "avg": [
     2.0,
-    2.12
+    2.11
    ],
    "h2h": 3.0,
    "h2h_n": 5,
@@ -3426,13 +3460,13 @@
   "league_code": "mls",
   "markets": {
    "1.5": {
-    "best": -700,
+    "best": -650,
     "book": "DraftKings",
-    "status": "below"
+    "status": "qualifying"
    },
    "2.5": {
-    "best": -205,
-    "book": "DraftKings",
+    "best": -200,
+    "book": "FanDuel",
     "status": "qualifying"
    }
   },
@@ -3469,6 +3503,44 @@
     "status": "qualifying"
    }
   },
+  "notes": {
+   "details": [
+    "First-half sub: FC Cincinnati 23'",
+    "Red card: FC Cincinnati 72'",
+    "Goal 89'",
+    "Goal 90'",
+    "Injury delay 21'",
+    "Injury delay 29'"
+   ],
+   "flags": [
+    "first_half_sub",
+    "injury_delay",
+    "late_goal",
+    "red_card"
+   ],
+   "stats": {
+    "saves": [
+     2,
+     0
+    ],
+    "shots": [
+     9,
+     11
+    ],
+    "sot": [
+     3,
+     3
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 3,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-06",
+   "total": 4
+  },
   "stats": {
    "avg": [
     1.94,
@@ -3492,12 +3564,12 @@
   "league_code": "mls",
   "markets": {
    "1.5": {
-    "best": -450,
+    "best": -400,
     "book": "DraftKings",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -145,
+    "best": -130,
     "book": "DraftKings",
     "status": "qualifying"
    }
