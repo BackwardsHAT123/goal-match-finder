@@ -9,7 +9,7 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -800,
+    "best": -750,
     "book": "DraftKings",
     "status": "below"
    },
@@ -1674,6 +1674,32 @@
     "status": "pending_odds"
    }
   },
+  "notes": {
+   "details": [],
+   "flags": [],
+   "stats": {
+    "saves": [
+     3,
+     4
+    ],
+    "shots": [
+     16,
+     23
+    ],
+    "sot": [
+     6,
+     5
+    ]
+   }
+  },
+  "result": {
+   "away": 2,
+   "home": 2,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-10",
+   "total": 4
+  },
   "stats": {
    "avg": [
     2.2,
@@ -1706,6 +1732,40 @@
     "book": "FanDuel",
     "status": "qualifying"
    }
+  },
+  "notes": {
+   "details": [
+    "Injury delay 26'",
+    "Injury delay 43'",
+    "Injury delay 48'",
+    "Injury delay 80'",
+    "Injury delay 90'"
+   ],
+   "flags": [
+    "injury_delay"
+   ],
+   "stats": {
+    "saves": [
+     2,
+     1
+    ],
+    "shots": [
+     10,
+     14
+    ],
+    "sot": [
+     0,
+     3
+    ]
+   }
+  },
+  "result": {
+   "away": 0,
+   "home": 0,
+   "over15": false,
+   "over25": false,
+   "settled_on": "2026-12-10",
+   "total": 0
   },
   "stats": {
    "avg": [
@@ -2389,6 +2449,43 @@
     "status": "qualifying"
    }
   },
+  "notes": {
+   "details": [
+    "Penalty scored: Atl\u00e9tico Madrid 20'",
+    "First-half sub: Atl\u00e9tico Madrid 32'",
+    "Goal 85'",
+    "Injury delay 7'",
+    "Injury delay 7'"
+   ],
+   "flags": [
+    "first_half_sub",
+    "injury_delay",
+    "late_goal",
+    "penalty"
+   ],
+   "stats": {
+    "saves": [
+     3,
+     2
+    ],
+    "shots": [
+     9,
+     15
+    ],
+    "sot": [
+     2,
+     5
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 1,
+   "over15": true,
+   "over25": false,
+   "settled_on": "2026-12-10",
+   "total": 2
+  },
   "stats": {
    "avg": [
     2.7,
@@ -2421,6 +2518,32 @@
     "book": "FanDuel",
     "status": "qualifying"
    }
+  },
+  "notes": {
+   "details": [],
+   "flags": [],
+   "stats": {
+    "saves": [
+     1,
+     1
+    ],
+    "shots": [
+     17,
+     11
+    ],
+    "sot": [
+     3,
+     6
+    ]
+   }
+  },
+  "result": {
+   "away": 4,
+   "home": 2,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-10",
+   "total": 6
   },
   "stats": {
    "avg": [
@@ -2455,6 +2578,43 @@
     "status": "pending_odds"
    }
   },
+  "notes": {
+   "details": [
+    "First-half sub: Internazionale 24'",
+    "Penalty scored: Borussia Dortmund 63'",
+    "Goal 90'",
+    "Injury delay 4'",
+    "Injury delay 20'"
+   ],
+   "flags": [
+    "first_half_sub",
+    "injury_delay",
+    "late_goal",
+    "penalty"
+   ],
+   "stats": {
+    "saves": [
+     2,
+     3
+    ],
+    "shots": [
+     9,
+     11
+    ],
+    "sot": [
+     5,
+     4
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 2,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-10",
+   "total": 3
+  },
   "stats": {
    "avg": [
     1.59,
@@ -2487,6 +2647,36 @@
     "book": "DraftKings",
     "status": "qualifying"
    }
+  },
+  "notes": {
+   "details": [
+    "Goal 89'"
+   ],
+   "flags": [
+    "late_goal"
+   ],
+   "stats": {
+    "saves": [
+     1,
+     6
+    ],
+    "shots": [
+     21,
+     14
+    ],
+    "sot": [
+     7,
+     3
+    ]
+   }
+  },
+  "result": {
+   "away": 2,
+   "home": 1,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-10",
+   "total": 3
   },
   "stats": {
    "avg": [
@@ -3856,12 +4046,12 @@
   "league_code": "mls",
   "markets": {
    "1.5": {
-    "best": -550,
+    "best": -525,
     "book": "DraftKings",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -175,
+    "best": -170,
     "book": "DraftKings",
     "status": "qualifying"
    }
