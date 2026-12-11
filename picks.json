@@ -490,6 +490,39 @@
    ]
   }
  },
+ "401880078": {
+  "away": "Sheffield United",
+  "event_id": "401880078",
+  "flagged_on": "2026-12-11",
+  "home": "West Bromwich Albion",
+  "kickoff": "2026-12-18T20:00Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.6,
+    1.5
+   ],
+   "h2h": 2.4,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    5
+   ]
+  }
+ },
  "401880108": {
   "away": "Bolton Wanderers",
   "event_id": "401880108",
@@ -4052,7 +4085,7 @@
    },
    "2.5": {
     "best": -170,
-    "book": "DraftKings",
+    "book": "FanDuel",
     "status": "qualifying"
    }
   },
