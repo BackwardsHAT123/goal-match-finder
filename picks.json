@@ -19,6 +19,41 @@
     "status": "qualifying"
    }
   },
+  "notes": {
+   "details": [
+    "First-half sub: Chelsea 26'",
+    "Own goal 84'",
+    "Injury delay 23'",
+    "Injury delay 35'"
+   ],
+   "flags": [
+    "first_half_sub",
+    "injury_delay",
+    "own_goal"
+   ],
+   "stats": {
+    "saves": [
+     0,
+     4
+    ],
+    "shots": [
+     15,
+     7
+    ],
+    "sot": [
+     6,
+     3
+    ]
+   }
+  },
+  "result": {
+   "away": 3,
+   "home": 3,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-13",
+   "total": 6
+  },
   "stats": {
    "avg": [
     1.93,
@@ -512,13 +547,13 @@
   },
   "stats": {
    "avg": [
-    1.6,
-    1.5
+    1.52,
+    1.57
    ],
    "h2h": 2.4,
    "h2h_n": 5,
    "last5": [
-    5,
+    4,
     5
    ]
   }
@@ -546,7 +581,7 @@
   "stats": {
    "avg": [
     1.95,
-    1.8
+    1.76
    ],
    "h2h": 1.8,
    "h2h_n": 5,
