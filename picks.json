@@ -276,7 +276,7 @@
     "status": "qualifying"
    },
    "2.5": {
-    "best": -177,
+    "best": -180,
     "book": "Bovada",
     "status": "qualifying"
    }
@@ -4180,12 +4180,12 @@
   "league_code": "mls",
   "markets": {
    "1.5": {
-    "best": -520,
+    "best": -480,
     "book": "FanDuel",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -158,
+    "best": -148,
     "book": "FanDuel",
     "status": "qualifying"
    }
