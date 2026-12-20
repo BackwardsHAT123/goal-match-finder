@@ -613,7 +613,7 @@
   },
   "stats": {
    "avg": [
-    1.76,
+    1.73,
     1.59
    ],
    "h2h": 3.8,
@@ -647,7 +647,7 @@
   "stats": {
    "avg": [
     2.0,
-    1.95
+    2.0
    ],
    "h2h": 3.2,
    "h2h_n": 5,
@@ -680,7 +680,7 @@
   "stats": {
    "avg": [
     1.5,
-    1.9
+    1.86
    ],
    "h2h": 2.6,
    "h2h_n": 5,
@@ -773,6 +773,37 @@
     "book": null,
     "status": "pending_odds"
    }
+  },
+  "notes": {
+   "details": [
+    "Red card: Norwich City 45'",
+    "Red card: Norwich City 81'"
+   ],
+   "flags": [
+    "red_card"
+   ],
+   "stats": {
+    "saves": [
+     6,
+     1
+    ],
+    "shots": [
+     7,
+     31
+    ],
+    "sot": [
+     4,
+     7
+    ]
+   }
+  },
+  "result": {
+   "away": 1,
+   "home": 3,
+   "over15": true,
+   "over25": true,
+   "settled_on": "2026-12-20",
+   "total": 4
   },
   "stats": {
    "avg": [
