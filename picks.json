@@ -314,6 +314,38 @@
     "status": "qualifying"
    }
   },
+  "notes": {
+   "details": [
+    "Red card: Aston Villa 55'",
+    "8 shots on target, 2 goals"
+   ],
+   "flags": [
+    "red_card",
+    "wasteful"
+   ],
+   "stats": {
+    "saves": [
+     1,
+     5
+    ],
+    "shots": [
+     19,
+     8
+    ],
+    "sot": [
+     5,
+     3
+    ]
+   }
+  },
+  "result": {
+   "away": 2,
+   "home": 0,
+   "over15": true,
+   "over25": false,
+   "settled_on": "2026-12-22",
+   "total": 2
+  },
   "stats": {
    "avg": [
     2.0,
@@ -587,6 +619,105 @@
    "h2h_n": 5,
    "last5": [
     5,
+    4
+   ]
+  }
+ },
+ "401879670": {
+  "away": "West Ham United",
+  "event_id": "401879670",
+  "flagged_on": "2026-12-22",
+  "home": "Southampton",
+  "kickoff": "2026-12-29T20:15Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.82,
+    2.0
+   ],
+   "h2h": 2.8,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    4
+   ]
+  }
+ },
+ "401879673": {
+  "away": "Bolton Wanderers",
+  "event_id": "401879673",
+  "flagged_on": "2026-12-22",
+  "home": "Middlesbrough",
+  "kickoff": "2026-12-29T19:45Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.86,
+    1.55
+   ],
+   "h2h": 3.2,
+   "h2h_n": 5,
+   "last5": [
+    4,
+    5
+   ]
+  }
+ },
+ "401879677": {
+  "away": "Cardiff City",
+  "event_id": "401879677",
+  "flagged_on": "2026-12-22",
+  "home": "Birmingham City",
+  "kickoff": "2026-12-29T20:00Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.68,
+    1.82
+   ],
+   "h2h": 1.6,
+   "h2h_n": 5,
+   "last5": [
+    4,
     4
    ]
   }
