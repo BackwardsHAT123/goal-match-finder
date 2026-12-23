@@ -9,13 +9,13 @@
   "league_code": "epl",
   "markets": {
    "1.5": {
-    "best": -625,
+    "best": -600,
     "book": "Bovada",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -185,
-    "book": "Bovada",
+    "best": -182,
+    "book": "BetRivers",
     "status": "qualifying"
    }
   },
