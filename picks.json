@@ -10,12 +10,12 @@
   "markets": {
    "1.5": {
     "best": -600,
-    "book": "Bovada",
+    "book": "DraftKings",
     "status": "qualifying"
    },
    "2.5": {
-    "best": -182,
-    "book": "BetRivers",
+    "best": -185,
+    "book": "Bovada",
     "status": "qualifying"
    }
   },
