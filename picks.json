@@ -14,7 +14,7 @@
     "status": "qualifying"
    },
    "2.5": {
-    "best": -185,
+    "best": -183,
     "book": "Bovada",
     "status": "qualifying"
    }
@@ -616,6 +616,39 @@
     2.88
    ],
    "h2h": 3.2,
+   "h2h_n": 5,
+   "last5": [
+    5,
+    4
+   ]
+  }
+ },
+ "401879658": {
+  "away": "Cardiff City",
+  "event_id": "401879658",
+  "flagged_on": "2026-12-25",
+  "home": "Southampton",
+  "kickoff": "2027-01-01T15:00Z",
+  "league": "Championship",
+  "league_code": "championship",
+  "markets": {
+   "1.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   },
+   "2.5": {
+    "best": null,
+    "book": null,
+    "status": "pending_odds"
+   }
+  },
+  "stats": {
+   "avg": [
+    1.82,
+    1.82
+   ],
+   "h2h": 4.2,
    "h2h_n": 5,
    "last5": [
     5,
